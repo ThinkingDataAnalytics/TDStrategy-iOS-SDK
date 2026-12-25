@@ -8,7 +8,7 @@
 
 Pod::Spec.new do |s|
   s.name             = 'TDStrategy'
-  s.version          = '1.4.4'
+  s.version          = '1.5.0'
   s.summary          = 'A short description of TDStrategy.'
 
 # This description is used to generate tags and improve search results.
@@ -28,12 +28,13 @@ TODO: Add long description of the pod here.
   s.source           = { :git => 'https://github.com/ThinkingDataAnalytics/TDStrategy-iOS-SDK.git', :tag => "v#{s.version}" }
   # s.social_media_url = 'https://twitter.com/<TWITTER_USERNAME>'
 
-  s.ios.deployment_target = '9.0'
+  s.ios.deployment_target = '12.0'
 
   s.static_framework = true
   s.resource_bundles = {'TDStrategy' => ['TDStrategy/Resources/**/*']}
   s.vendored_frameworks = 'TDStrategy/Classes/**/*.xcframework'
 
-  s.dependency 'TDRemoteConfig', '1.3.3'
+  s.dependency 'TDRemoteConfig', '1.3.4'
+  s.dependency 'TDContentUI', '1.0.0'
 
 end
